@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DORMLINK: Integrated Dormitory Management and Student Accommodation System
 
 **IT353A · BSIT 3C · Group 1 — DYNAMITE**  
@@ -79,3 +80,7 @@
 - **BR-10:** Only the assigned Maintenance Staff member can update or complete a request.
 - **BR-11:** Visitor entries allowed only for residents currently `Checked In`.
 - **BR-12:** Receipt numbers are `UNIQUE` and protected by SQLite `BEFORE UPDATE` / `BEFORE DELETE` triggers plus no edit/delete endpoints.
+=======
+# Dormlink_Project
+A web-based Dormitory Management and Student Accommodation System designed to manage room reservations, tenant records, payments, maintenance requests, and dormitory information.
+>>>>>>> c4b356a03864d25563d758fe5cfc73b8dbadbe58
