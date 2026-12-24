@@ -1,0 +1,6 @@
+# Disable PHP execution inside uploads directory for security
+<FilesMatch "\.(php|php5|php7|php8|phtml|phar)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+Options -Indexes

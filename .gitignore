@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+dist-server/
+
+# Database files
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Uploaded files
+uploads/*
+!uploads/.gitkeep
+
+# Passwords and API keys
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+
+# Logs
+*.log

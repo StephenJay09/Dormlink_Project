@@ -1,0 +1,18 @@
+# Local secrets / environment overrides (never commit!)
+config/config.local.php
+.env
+
+# Ignore future real student/resident uploads (keep folder structure & sample PDFs)
+uploads/applications/*
+uploads/payments/*
+uploads/maintenance/*
+!uploads/applications/sample-school-id.pdf
+!uploads/applications/sample-coe.pdf
+!uploads/payments/sample-proof-gcash.pdf
+!uploads/.htaccess
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
